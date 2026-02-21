@@ -1,0 +1,13 @@
+export default {content: [
+  './index.html',
+  './src/**/*.{js,ts,jsx,tsx}'
+],
+  theme: {
+    extend: {
+      fontFamily: {
+        syne: ['Syne', 'sans-serif'],
+        sans: ['Instrument Sans', 'sans-serif'],
+      },
+    },
+  },
+}
